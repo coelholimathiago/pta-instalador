@@ -1,0 +1,7 @@
+{
+  "name": "pta-primeiros-passos",
+  "displayName": "PTA · Primeiros passos",
+  "description": "Guia, pelo navegador, quem é da PTA a liberar o plugin Financeiro PTA: aceitar o convite do GitHub, gerar a chave de acesso e colar no Claude. Não guarda dado nenhum.",
+  "author": { "name": "PTA" },
+  "keywords": ["pta", "instalação", "financeiro"]
+}

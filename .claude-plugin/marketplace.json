@@ -1,0 +1,12 @@
+{
+  "name": "pta",
+  "owner": { "name": "PTA" },
+  "description": "Primeiros passos da PTA no Claude. Público: só guia a instalação, sem dados nem regras de negócio.",
+  "plugins": [
+    {
+      "name": "pta-primeiros-passos",
+      "source": "./primeiros-passos",
+      "description": "Guia, pelo navegador, a liberação do plugin Financeiro PTA (privado) e o login da Central."
+    }
+  ]
+}
